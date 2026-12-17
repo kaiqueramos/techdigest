@@ -1,5 +1,247 @@
 [
   {
+    "title": "Security Testing for Replit, Claude Code",
+    "titlePt": "Testes de segurança para Replit e Claude Code",
+    "url": "https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps",
+    "source": "ProductHunt",
+    "sources": [
+      "ProductHunt"
+    ],
+    "reason": "Uma nova ferramenta faz testes de segurança em agentes de programação como Replit e Claude Code. A ideia é verificar se esses agentes geram código vulnerável ou aceitam instruções maliciosas antes de o resultado entrar em produção. É relevante para equipes que colocam assistentes de código em pipelines automatizados e precisam derevisionar o que a máquina entrega.",
+    "reasonEn": "A new tool runs security tests on coding agents such as Replit and Claude Code. It checks whether these agents generate vulnerable code or follow malicious instructions before their output reaches production. This matters for teams that put coding assistants into automated pipelines and need to review what the machine produces.",
+    "score": 0.65,
+    "tags": [
+      "segurança",
+      "agentes",
+      "código"
+    ],
+    "img": "img/7155538c2663.jpg",
+    "ts": 1797518414,
+    "addedTs": 1797518807,
+    "urlHash": "7155538c2663",
+    "titleHash": "7a7d39823d40"
+  },
+  {
+    "title": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
+    "titlePt": "Roteador open source para trilhas de agentes em Rust",
+    "url": "https://github.com/openspans/openspans",
+    "source": "HackerNews",
+    "sources": [
+      "HackerNews"
+    ],
+    "reason": "O OpenSpans é um roteador de código aberto para as trilhas de execução de agentes de IA, escrito em Rust. Ele ajuda a organizar e observar o que os agentes fazem, o que é útil para depurar fluxos com várias etapas e chamadas de modelos. É um projeto pequeno, mas útil para quem opera agentes em produção e precisa de rastreabilidade.",
+    "reasonEn": "OpenSpans is an open source router for AI agent execution traces, written in Rust. It helps organize and observe what agents do, which is useful for debugging multi-step flows and model calls. It is a small project but a practical one for people running agents in production who need traceability.",
+    "score": 0.5,
+    "tags": [
+      "open-source",
+      "agentes",
+      "rust"
+    ],
+    "img": "img/9cf035c07318.jpg",
+    "ts": 1797517988,
+    "addedTs": 1797518807,
+    "urlHash": "9cf035c07318",
+    "titleHash": "2b66b92a1a46"
+  },
+  {
+    "title": "Hardwired Chips Might Pause AI Training",
+    "titlePt": "Chips dedicados podem frear o treinamento de IA",
+    "url": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+    "source": "HackerNews",
+    "sources": [
+      "HackerNews"
+    ],
+    "reason": "Uma análise no Hacker News discute como chips com circuitos fixos, sem programação flexível, podem frear o crescimento do treinamento de IA. Em vez de adicionar cada vez mais processadores genéricos, o texto aponta limites de energia e comunicação como entraves do modelo atual. Se a leitura se confirmar, o ritmo de evolução e o custo dos grandes modelos mudam nos próximos anos.",
+    "reasonEn": "An analysis on Hacker News discusses how chips with fixed circuitry and no flexible programming could slow the growth of AI training. Instead of adding ever more generic processors, it points to energy and communication limits as bottlenecks in the current model. If the reading holds, the pace of progress and the cost of large models change in coming years.",
+    "score": 0.55,
+    "tags": [
+      "chips",
+      "treinamento",
+      "hardware"
+    ],
+    "img": "img/c95e2a8f229c.jpg",
+    "ts": 1797517368,
+    "addedTs": 1797518807,
+    "urlHash": "c95e2a8f229c",
+    "titleHash": "2594d2fd558f"
+  },
+  {
+    "title": "Best Open Weight AI Models",
+    "titlePt": "Guia dos melhores modelos de pesos abertos",
+    "url": "https://vercel.com/i/open-weight-ai-models",
+    "source": "HackerNews",
+    "sources": [
+      "HackerNews"
+    ],
+    "reason": "Uma compilação no Hacker News reúne os melhores modelos de pesos abertos disponíveis para uso e inspeção. Modelos de pesos abertos podem ser baixados, executados localmente e auditados, o que atrai empresas e desenvolvedores que precisam de controle sobre os dados. A lista ajuda a escolher por custo, licença e desempenho, mas é apenas uma fotografia de um momento do mercado.",
+    "reasonEn": "A Hacker News roundup gathers the best open weight models available for use and inspection. Open weight models can be downloaded, run locally and audited, which appeals to companies and developers who need control over their data. The list helps with choices on cost, license and performance, but it is only a snapshot of one moment.",
+    "score": 0.6,
+    "tags": [
+      "modelos",
+      "open-weight",
+      "guia"
+    ],
+    "img": "img/6fbc9ce02a80.jpg",
+    "ts": 1797516936,
+    "addedTs": 1797518807,
+    "urlHash": "6fbc9ce02a80",
+    "titleHash": "1376ddf3a65d"
+  },
+  {
+    "title": "Pre-read email/PDF MCP vs. ChatGPT Outlook: 50-pair zero-hints benchmark",
+    "titlePt": "Comparativo: protocolo MCP contra ChatGPT no Outlook",
+    "url": "https://ultranaut.ai/benchmark",
+    "source": "HackerNews",
+    "sources": [
+      "HackerNews"
+    ],
+    "reason": "Um comparativo no Hacker News testa 50 pares de e-mails e PDFs lidos por uma ferramenta de protocolo MCP contra o ChatGPT conectado ao Outlook. O teste rodou sem dicas extras, para medir a diferença real entre as duas abordagens de leitura prévia de documentos. É informação prática para quem quer saber qual método funciona melhor em rotinas de escritório com IA.",
+    "reasonEn": "A Hacker News comparison tests 50 email and PDF pairs read by an MCP-based tool against ChatGPT connected to Outlook. The test ran with no extra hints, to measure the real difference between the two ways of pre-reading documents. It is practical information for anyone deciding which method works better in AI-assisted office routines.",
+    "score": 0.55,
+    "tags": [
+      "comparativo",
+      "mcp",
+      "produtividade"
+    ],
+    "img": "img/1c6efac57447.jpg",
+    "ts": 1797516893,
+    "addedTs": 1797518807,
+    "urlHash": "1c6efac57447",
+    "titleHash": "e71a6cf490c6"
+  },
+  {
+    "title": "South Korea is offering free AI agents",
+    "titlePt": "Coreia do Sul oferece agentes de IA gratuitos",
+    "url": "https://all.adot.ai/",
+    "source": "HackerNews",
+    "sources": [
+      "HackerNews"
+    ],
+    "reason": "O governo da Coreia do Sul está distribuindo agentes de IA gratuitos à população. A iniciativa coloca ferramentas de assistente à disposição de cidadãos e empresas do país, num cenário em que poucos Offered esse tipo de acesso amplo. É relevante para o público comum, que pode ganhar mais um canal de serviços públicos com IA, e para o mercado, que amplia a base de usuários de agentes.",
+    "reasonEn": "The South Korean government is handing out free AI agents to the population. The initiative puts assistant tools in reach of citizens and companies in a country, in a landscape where few nations offer such broad access. It matters to the general public, who gains another channel for AI-powered public services, and to the market, which widens the base of agent users.",
+    "score": 0.65,
+    "tags": [
+      "coreia",
+      "política",
+      "agentes"
+    ],
+    "img": "img/5855879da891.jpg",
+    "ts": 1797516209,
+    "addedTs": 1797518807,
+    "urlHash": "5855879da891",
+    "titleHash": "526de3aa63bd"
+  },
+  {
+    "title": "Programmers in crisis about AI coding",
+    "titlePt": "Programadores em crise com o código feito por IA",
+    "url": "https://justin.searls.co/takes/2026-12-09-20h59m50s/",
+    "source": "HackerNews",
+    "sources": [
+      "HackerNews"
+    ],
+    "reason": "Uma discussão no Hacker News expõe a crise de confiança de programadores diante do código gerado por IA. O debate reúne relatos de produtividade aparente, de revisão cada vez maior do que a máquina escreve e de dúvidas sobre a própria valorização no mercado de trabalho. É um sinal de que a mudança já chegou ao dia a dia de quem programa, mesmo fora das empresas mais avançadas.",
+    "reasonEn": "A Hacker News discussion exposes the trust crisis of programmers facing AI-generated code. The thread collects accounts of apparent productivity, of growing review work on machine-written code and of doubts about one's own standing in the job market. It is a sign that the shift already reached the daily work of programmers, even outside the most advanced companies.",
+    "score": 0.5,
+    "tags": [
+      "carreira",
+      "código",
+      "debate"
+    ],
+    "img": "img/be015fbaea3b.jpg",
+    "ts": 1797515862,
+    "addedTs": 1797518807,
+    "urlHash": "be015fbaea3b",
+    "titleHash": "663538683a2f"
+  },
+  {
+    "title": "Google agrees $1B payout after switching Gemini on for kids",
+    "titlePt": "Google paga 1 bilhão de dólares após ativar Gemini em crianças",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/17/google-agrees-1b-payout-after-switching-gemini-on-for-kids/5317278",
+    "source": "HackerNews",
+    "sources": [
+      "HackerNews"
+    ],
+    "reason": "O Google chegou a um acordo de 1 bilhão de dólares ligado à ativação do Gemini, seu assistente de IA, em contas de crianças. O caso ganhou força depois que a empresa passou a oferecer recursos do Gemini a menores sem autorização explícita dos responsáveis, atraindo ações de autoridades sobre privacidade infantil nos Estados Unidos. Quem tem conta do Google para os filhos precisa conferir as regras de idade e os controles parentais. Para o mercado, é mais um sinal de que a regulação da IA para menores está apertando e pode afetar produtos infantis de outras empresas.",
+    "reasonEn": "Google reached a one billion dollar settlement over turning on Gemini, its AI assistant, on children's accounts. The case gained force after the company enabled Gemini features for minors without explicit parental consent, drawing actions from authorities on child privacy in the United States. Anyone with a Google account for their kids should check age rules and parental controls. For the market, it is another sign that regulation of AI for minors is tightening and could affect other companies' children's products.",
+    "score": 0.85,
+    "tags": [
+      "google",
+      "privacidade",
+      "regulação"
+    ],
+    "img": "img/3589c2146cf2.jpg",
+    "ts": 1797515744,
+    "addedTs": 1797518807,
+    "urlHash": "3589c2146cf2",
+    "titleHash": "6bb9a0f4491a"
+  },
+  {
+    "title": "The Solution to AI Slop Code May Be Formal Verification",
+    "titlePt": "A solução para o código 'slop' de IA pode ser a verificação formal",
+    "url": "https://spectrum.ieee.org/formal-verification-code",
+    "source": "HackerNews",
+    "sources": [
+      "HackerNews"
+    ],
+    "reason": "Uma discussão no Hacker News defende que a verificação formal pode ser a resposta para o chamado 'slop code', aquele código medíocre gerado por IA que parece funcionar, mas sem garantia de que esteja certo. A proposta é usar provas matemáticas para checar se o programa faz o que promete, em vez de depender só de testes e de revisão humana. O debate interessa principalmente times que usam IA para escrever código em volume e precisam de garantias confiáveis. Na prática, a verificação formal ainda é cara e complexa, então hoje serve mais como direção de fundo do que como solução pronta.",
+    "reasonEn": "A Hacker News discussion argues that formal verification may be the answer to so-called AI slop code: mediocre AI-generated code that looks fine but nobody can prove it is correct. The proposal is to use mathematical proofs to check that a program does what it promises instead of relying on tests and human review alone. The debate matters mainly to teams using AI to write code at scale, who need reliable guarantees. In practice formal verification is still expensive and complex, so today it is more a direction of travel than a ready-made fix.",
+    "score": 0.68,
+    "tags": [
+      "código",
+      "verificação",
+      "qualidade"
+    ],
+    "img": "img/731237476c55.jpg",
+    "ts": 1797513785,
+    "addedTs": 1797518807,
+    "urlHash": "731237476c55",
+    "titleHash": "fd7d4802c70f"
+  },
+  {
+    "title": "The Download: AI&#8217;s year in 10 charts and China&#8217;s grip on rare earths",
+    "titlePt": "O resumo do ano da IA em 10 gráficos e o domínio da China sobre terras raras",
+    "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+    "source": "MIT Tech Review",
+    "sources": [
+      "MIT Tech Review"
+    ],
+    "reason": "O MIT Technology Review reuniu em dez gráficos um balanço do ano da inteligência artificial, com números de uso, investimento e capacidade dos modelos. A edição também destaca o peso da China na produção de terras raras, materiais essenciais para chips, baterias e equipamentos eletrônicos. O resumo funciona como panorama rápido para quem quer entender o momento da IA sem ler dezenas de artigos. Os gráficos ajudam a separar exagero de mudança real ao mostrar onde o dinheiro e o uso realmente cresceram. É útil para gestores e desenvolvedores que precisam raciocinar sobre escala.",
+    "reasonEn": "MIT Technology Review gathered ten charts summarizing the year in artificial intelligence, with numbers on usage, investment and model capability. The edition also highlights China's grip on rare earths, materials essential for chips, batteries and electronics. The roundup works as a quick overview for anyone trying to understand where AI stands without reading dozens of articles. The charts help separate hype from real change by showing where money and usage actually grew. It is useful for managers and developers who need to reason about scale.",
+    "score": 0.6,
+    "tags": [
+      "ia",
+      "resumo",
+      "terras raras"
+    ],
+    "img": "img/9bbad7c0f884.jpg",
+    "ts": 1797513000,
+    "addedTs": 1797518807,
+    "urlHash": "9bbad7c0f884",
+    "titleHash": "a459560c1fc3"
+  },
+  {
+    "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+    "titlePt": "ChatGPT Skydive: uma visão radical do futuro dos computadores com IA",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+    "source": "The Verge",
+    "sources": [
+      "The Verge"
+    ],
+    "reason": "O The Verge analisa o 'ChatGPT Skydive', uma visão da OpenAI para o futuro dos computadores em que a inteligência artificial ocupa o centro da experiência. A ideia é que a IA olha para a tela, entende o contexto e executa a tarefa sozinha, com a pessoa apenas acompanhando ou corrigindo o caminho. O texto é mais um exercício especulativo do que o lançamento de um produto, e serve como sinal da direção que interfaces e ferramentas de uso do computador estão tomando. Isso afeta quem desenha software, porque a interface pode passar a ser construída para o agente e não para o clique humano.",
+    "reasonEn": "The Verge breaks down 'ChatGPT Skydive', an OpenAI vision for the future of computers in which artificial intelligence sits at the center of the experience. The idea is that the AI looks at the screen, understands the context and carries out the task on its own, with the person only watching or correcting it. The piece is more of a speculative exercise than a product launch, and works as a signal of where interfaces and computer-use tools are heading. It matters for anyone designing software, since interfaces may increasingly be built for the agent rather than the human click.",
+    "score": 0.72,
+    "tags": [
+      "openai",
+      "agentes",
+      "computação"
+    ],
+    "img": "img/3fce5f4bf46a.jpg",
+    "ts": 1797503441,
+    "addedTs": 1797518807,
+    "urlHash": "3fce5f4bf46a",
+    "titleHash": "13343e502cd2"
+  },
+  {
     "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
     "titlePt": "A Allstate admite que uma falha massiva foi causada por ataques com IA",
     "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
