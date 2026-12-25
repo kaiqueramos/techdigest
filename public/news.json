@@ -1,5 +1,247 @@
 [
   {
+    "title": "Show HN: Ohmywired helps coding agents talk to each other",
+    "titlePt": "Ohmywired faz agentes de código se comunicarem",
+    "url": "https://github.com/ohmywired/omw",
+    "source": "HackerNews",
+    "sources": [
+      "HackerNews"
+    ],
+    "reason": "O Ohmywired, apresentado no Hacker News, cria uma ponte para que agentes de programação conversem entre si. A ideia é dividir uma tarefa maior entre várias intelligências artificiais e coordenar o que cada uma faz. Isso pode ajudar em automações longas, onde um único agente trava ou se perde. É relevante para quem já usa agentes de código no dia a dia.",
+    "reasonEn": "Ohmywired, shown on Hacker News, builds a bridge so coding agents can talk to each other. The goal is to split a bigger job across several artificial intelligences and coordinate what each one does. That can help with long automations where a single agent gets stuck or loses track. It matters for people who already run coding agents every day.",
+    "score": 0.55,
+    "tags": [
+      "agentes",
+      "código",
+      "automação"
+    ],
+    "img": "img/a053a75b4d8b.jpg",
+    "ts": 1798170489,
+    "addedTs": 1798170959,
+    "urlHash": "a053a75b4d8b",
+    "titleHash": "49b5918e5990"
+  },
+  {
+    "title": "Show HN: YOLO-AI – One prefix for every AI CLI's skip-permissions flag",
+    "titlePt": "YOLO-AI: um prefixo para liberar IAs em todos os CLIs",
+    "url": "https://github.com/2501224066/yolo-ai",
+    "source": "HackerNews",
+    "sources": [
+      "HackerNews"
+    ],
+    "reason": "O YOLO-AI é um prefixo único que ativa, de uma vez, a opção de pular permissões em vários CLIs de IA. A flag removes confirmation prompts and speeds up agent work, but it also widens the chance of an AI editing files or running commands without a human in the loop. The project appears as a Show HN and is useful for testing what agents really do under time pressure. Still, it deserves caution on production machines.",
+    "reasonEn": "YOLO-AI is a single prefix that turns on the skip-permissions flag across several AI command line tools at once. Removing confirmation prompts speeds up agent work, but it also raises the odds of an AI editing files or running commands with no human in the loop. The project appeared as a Show HN and is useful for testing what agents really do under time pressure. Even so, it deserves caution on production machines.",
+    "score": 0.5,
+    "tags": [
+      "agentes",
+      "segurança",
+      "linha de comando"
+    ],
+    "img": "img/fd7928a1587d.jpg",
+    "ts": 1798170466,
+    "addedTs": 1798170959,
+    "urlHash": "fd7928a1587d",
+    "titleHash": "d95b2bc574c5"
+  },
+  {
+    "title": "China reportedly weighs rare earth export ban over US AI chip curbs",
+    "titlePt": "China avalia banir exports de terras raras por causa de restrições a chips de IA",
+    "url": "https://vectorwire.ai/article/china-reportedly-weighs-rare-earth-export-ban-over-us-ai-chip-curbs-16f27e",
+    "source": "HackerNews",
+    "sources": [
+      "HackerNews"
+    ],
+    "reason": "Segundo relatórios, a China estaria pesando um banimento de exportações de terras raras em resposta às restrições norte-americanas sobre chips usados em inteligência artificial. Terras raras são essenciais em motores, monitores e fabricação avançada de semicondutores. Um movimento assim afeta a cadeia global de hardware e pode encarecer servidores e dispositivos. É uma das notícias mais relevantes para quem acompanha a infraestrutura da IA.",
+    "reasonEn": "China is reportedly weighing a ban on rare earth exports in response to US restrictions on chips used for artificial intelligence. Rare earths are essential in motors, screens and advanced semiconductor manufacturing. Such a move affects the global hardware supply chain and could raise the cost of servers and devices. It is one of the most relevant stories for anyone tracking AI infrastructure.",
+    "score": 0.68,
+    "tags": [
+      "geopolítica",
+      "chips",
+      "hardware"
+    ],
+    "img": "img/3284e59e6d2f.jpg",
+    "ts": 1798163637,
+    "addedTs": 1798170959,
+    "urlHash": "3284e59e6d2f",
+    "titleHash": "a617d94dc65b"
+  },
+  {
+    "title": "AI Agents Need a Permission Slip. Who's Signing It?",
+    "titlePt": "Agentes de IA precisam de permissão – quem assina?",
+    "url": "https://sdarchitect.blog/2026/12/24/your-ai-agents-need-a-permission-slip-whos-signing-it/",
+    "source": "HackerNews",
+    "sources": [
+      "HackerNews"
+    ],
+    "reason": "Análise que discute o vácuo de governança em torno das permissões de agentes de IA. O texto questiona quem aprova ações automatizadas e como registrar decisões antes que virem problema. O debate ganha força à medida que empresas colocam agentes para executar tarefas reais. É leitura útil para quem define a política interna de uso de IA.",
+    "reasonEn": "An analysis discussing the governance gap around AI agent permissions. The piece asks who approves automated actions and how decisions should be logged before they turn into problems. The debate grows as companies put agents to work on real tasks. It is a useful read for anyone setting internal AI usage policy.",
+    "score": 0.5,
+    "tags": [
+      "agentes",
+      "governança",
+      "segurança"
+    ],
+    "img": "img/c9cf11795777.jpg",
+    "ts": 1798154089,
+    "addedTs": 1798170959,
+    "urlHash": "c9cf11795777",
+    "titleHash": "bc388c53b947"
+  },
+  {
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "titlePt": "App de tarefas Things agora funciona com ChatGPT e Claude",
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "source": "TechCrunch",
+    "sources": [
+      "TechCrunch"
+    ],
+    "reason": "O Things, aplicativo de lista de tarefas muito popular entre usuários de Apple, ganhou integração com ChatGPT e Claude. Agora é possível criar e consultar tarefas conversando com os assistentes, em vez de digitar item por item. A novelty mostra como aplicativos de produtividade estão virando interface para modelos de IA. Quem não usa o Things não sente o impacto imediato, mas os concorrentes tendem a seguir o mesmo caminho.",
+    "reasonEn": "Things, the popular to-do app among Apple users, added integration with ChatGPT and Claude. Users can now create and check off tasks by talking to the assistants instead of typing every item. The feature shows productivity apps turning into interfaces for AI models. People who do not use Things will not feel the impact right away, but competitors are likely to follow the same path.",
+    "score": 0.6,
+    "tags": [
+      "produtividade",
+      "integração",
+      "aplicativo"
+    ],
+    "img": "img/ffc4db7543a2.jpg",
+    "ts": 1798124400,
+    "addedTs": 1798170959,
+    "urlHash": "ffc4db7543a2",
+    "titleHash": "8fc889b320aa"
+  },
+  {
+    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "titlePt": "Funcionários da Meta sabiam que respostas de IA poderiam afastar tráfego de editores",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "source": "The Verge",
+    "sources": [
+      "The Verge"
+    ],
+    "reason": "Documentos internos da Meta mostram que os funcionários sabiam que respostas geradas por IA poderiam reduzir as visitas a sites de. A preocupação foi registrada antes mesmo de a empresa levar seus recursos de IA para o público em grande escala. O caso expõe a tensão ainda não resolvida entre assistentes de IA e o negócio do conteúdo na web. Quem produz conteúdo e depende de tráfego de busca, assim como quem constrói essas respostas, é diretamente afetado.",
+    "reasonEn": "Internal Meta documents show employees knew AI answers could drive traffic away from publishers. The concern was raised before the company pushed its AI features to the public at scale. The case exposes the unresolved tension between AI assistants and the web content business. Anyone whose revenue depends on search traffic, and anyone building those answers, is directly affected.",
+    "score": 0.7,
+    "tags": [
+      "meta",
+      "publicadores",
+      "trafego"
+    ],
+    "img": "img/82d3a79dd2bc.jpg",
+    "ts": 1798117683,
+    "addedTs": 1798170959,
+    "urlHash": "82d3a79dd2bc",
+    "titleHash": "c0c3c184bf50"
+  },
+  {
+    "title": "AI is giving people an extreme case of future shock",
+    "titlePt": "IA está causando um caso extremo de choque de futuro",
+    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+    "source": "MIT Tech Review",
+    "sources": [
+      "MIT Tech Review"
+    ],
+    "reason": "A MIT Technology Review publica uma análise sobre o desorientador que as pessoas sentem diante do ritmo da IA, conhecido como choque de futuro. A peça discute como a velocidade da mudança gera ansiedade e altera a relação das pessoas com o trabalho e a tecnologia. É uma reflexão, sem anúncio de produto nem evento novo. Ajuda a entender o impacto psicológico da IA, útil para equipes e editores que lidam com resistência dentro das organizações.",
+    "reasonEn": "MIT Technology Review publishes an analysis of the disorientation people feel about the pace of AI, often called future shock. The piece discusses how the speed of change creates anxiety and shifts how people relate to work and technology. It is reflection, with no product announcement or new event. It helps explain the psychological impact of AI, useful for teams and managers dealing with resistance inside organizations.",
+    "score": 0.5,
+    "tags": [
+      "análise",
+      "futuro",
+      "sociedade"
+    ],
+    "img": "img/aacc14d8104b.jpg",
+    "ts": 1798106400,
+    "addedTs": 1798170959,
+    "urlHash": "aacc14d8104b",
+    "titleHash": "417f15310cab"
+  },
+  {
+    "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+    "titlePt": "Novo conjunto de testes mede agentes de IA em sistemas de produção",
+    "url": "https://arxiv.org/abs/2612.37838",
+    "source": "arXiv AI",
+    "sources": [
+      "arXiv AI"
+    ],
+    "reason": "O Production Engineering Benchmark avalia agentes de IA em ambientes de produção reais, e não apenas em laboratórios controlados. O artigo propõe um sistema de notas para medir como os agentescumprem tarefas operacionais em sistemas em funcionamento. Para equipes que já colocaram agentes em produção, é uma referência útil para comparar abordagens. Ainda é trabalho de pesquisa, sem adoção ampla nem ferramenta pronta para o público geral.",
+    "reasonEn": "The Production Engineering Benchmark evaluates AI agents on live production systems instead of only in controlled labs. The paper proposes a grading system for how well agents handle operational tasks on running systems. For teams that already put agents into production, it is a useful reference for comparing approaches. It remains research work, without broad adoption or a ready-made tool for the general public.",
+    "score": 0.6,
+    "tags": [
+      "benchmark",
+      "agentes",
+      "produção"
+    ],
+    "img": "img/edec36c9bc01.jpg",
+    "ts": 1798088400,
+    "addedTs": 1798170959,
+    "urlHash": "edec36c9bc01",
+    "titleHash": "48fd8c66499b"
+  },
+  {
+    "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+    "titlePt": "De olimpíadas a problemas de palavra: falhas de raciocínio em grandes modelos",
+    "url": "https://arxiv.org/abs/2612.37882",
+    "source": "arXiv AI",
+    "sources": [
+      "arXiv AI"
+    ],
+    "reason": "O estudo compara o desempenho de grandes modelos de linguagem em problemas matemáticos de competição com o desempenho em enunciados do dia a dia. A conclusão é que a forte em tarefas Fama não se traduz automaticamente para problemas práticos. As lacunas Importam para quem usa modelos em tarefas reais, e não apenas em provas. Serve de alerta para não extrapolar resultados de avaliações acadêmicas.",
+    "reasonEn": "The study compares how large language models do on competition math problems versus everyday word problems. The conclusion is that strong performance on prestigious tasks does not automatically carry over to practical problems. The gaps matter for people using models on real tasks rather than only on exams. It is a warning against reading academic evaluation results as general ability.",
+    "score": 0.5,
+    "tags": [
+      "raciocínio",
+      "matemática",
+      "avaliação"
+    ],
+    "img": "img/58b57fa175f2.jpg",
+    "ts": 1798088400,
+    "addedTs": 1798170959,
+    "urlHash": "58b57fa175f2",
+    "titleHash": "1f87be519523"
+  },
+  {
+    "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
+    "titlePt": "Glass-Box: entendendo e controlando a memória de trabalho dos agentes",
+    "url": "https://arxiv.org/abs/2612.37982",
+    "source": "arXiv AI",
+    "sources": [
+      "arXiv AI"
+    ],
+    "reason": "O trabalho propõe explicar e controlar a memória de trabalho de um agente por meio de edições em um grafo, em vez de tratar a compactação de contexto como uma caixa-preta. A abordagem torna as etapas de sumarização do contexto inspecionáveis. Isso ajuda equipes a depurar agentes que perdem informações ou mudam de comportamento depois de compactar. É uma contribuição relevante para quem constrói agentes de longa duração.",
+    "reasonEn": "The paper proposes explaining and controlling an agent's working memory through graph edits instead of treating context compaction as a black box. The approach makes the context summarization steps inspectable. It helps teams debug agents that lose information or shift behavior after compaction. It is a relevant contribution for anyone building long-running agents.",
+    "score": 0.5,
+    "tags": [
+      "agentes",
+      "memória",
+      "depuracao"
+    ],
+    "img": "img/89fb759cc344.jpg",
+    "ts": 1798088400,
+    "addedTs": 1798170959,
+    "urlHash": "89fb759cc344",
+    "titleHash": "65a290867c77"
+  },
+  {
+    "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+    "titlePt": "Onde está o erro? Método em três níveis para avaliar fluxos com múltiplos agentes",
+    "url": "https://arxiv.org/abs/2612.38007",
+    "source": "arXiv AI",
+    "sources": [
+      "arXiv AI"
+    ],
+    "reason": "O artigo propõe um método em três níveis para localizar erros em fluxos de trabalho com múltiplos agentes já rodando em produção. A ideia é separar falhas do modelo, da orquestração e do sistema antes de sair corrigindo. O diagnóstico é útil para equipes cujos agentes falham de maneiras difíceis de reproduzir. É pesquisa com apego prático, mas ainda sem adoção ampla.",
+    "reasonEn": "The paper proposes a three-level method for locating errors in multi-agent workflows already running in production. The idea is to separate failures in the model, in orchestration and in the system before attempting a fix. The diagnosis helps teams whose agents fail in ways that are hard to reproduce. It is research with practical appeal, though not yet widely adopted.",
+    "score": 0.5,
+    "tags": [
+      "multiagente",
+      "produção",
+      "depuracao"
+    ],
+    "img": "img/0755dd644655.jpg",
+    "ts": 1798088400,
+    "addedTs": 1798170959,
+    "urlHash": "0755dd644655",
+    "titleHash": "4cd6f36c6c5a"
+  },
+  {
     "title": "Mistral 5",
     "titlePt": "Mistral 5 chega ao mercado",
     "url": "https://www.producthunt.com/products/mistral-7b",
