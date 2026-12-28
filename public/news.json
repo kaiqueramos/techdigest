@@ -1,5 +1,93 @@
 [
   {
+    "title": "An AI tutor that *works",
+    "titlePt": "Um tutor de IA que funciona",
+    "url": "https://notclass.com",
+    "source": "HackerNews",
+    "sources": [
+      "HackerNews"
+    ],
+    "reason": "O post no Hacker News apresenta um tutor de IA que, segundo o autor, funciona de verdade, em contraste com a maioria dos tutores conversacionais que entregam respostas genéricas. A promessa é de acompanhamento que realmente ajuda a aprender, e não apenas de responder perguntas. Para estudantes e para equipes que usam IA na formação, vale testar e comparar com as alternativas já conhecidas.",
+    "reasonEn": "The Hacker News post presents an AI tutor that, according to the author, actually works, unlike most conversational tutors that give generic answers. The promise is real learning support rather than just question answering. For students and teams using AI for training, it is worth testing against known alternatives.",
+    "score": 0.5,
+    "tags": [
+      "educação",
+      "produto",
+      "ia"
+    ],
+    "img": "img/82ad97233721.jpg",
+    "ts": 1798447067,
+    "addedTs": 1798448602,
+    "urlHash": "82ad97233721",
+    "titleHash": "423ea3640e57"
+  },
+  {
+    "title": "Templates for shipping AI-built code, from a Lisp built with Claude",
+    "titlePt": "Modelos para entregar código escrito por IA",
+    "url": "https://github.com/QFiSouthaven/starter-kit",
+    "source": "HackerNews",
+    "sources": [
+      "HackerNews"
+    ],
+    "reason": "O post reúne modelos de trabalho para publicar código construído por IA, a partir de uma linguagem Lisp que foi criada com o Claude. A proposta é transformar a produção acelerada de software em um processo com etapas, convenções e revisão humana definidas. É material prático para engenheiros que já usam agentes de codificação e querem reduzir retrabalho na entrega.",
+    "reasonEn": "The post collects working templates for shipping code built by AI, starting from a Lisp language that was created with Claude. The goal is to turn accelerated software production into a process with clear steps, conventions and human review. It is practical material for engineers already using coding agents who want less rework at delivery time.",
+    "score": 0.52,
+    "tags": [
+      "codigo",
+      "agentes",
+      "fluxo"
+    ],
+    "img": "img/8bc5416263d9.jpg",
+    "ts": 1798441641,
+    "addedTs": 1798448602,
+    "urlHash": "8bc5416263d9",
+    "titleHash": "efea52b42f85"
+  },
+  {
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "titlePt": "Trump alerta que projeto de chips tornaria ataque a Taiwan inevitável",
+    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "source": "TechCrunch",
+    "sources": [
+      "TechCrunch"
+    ],
+    "reason": "Donald Trump alertou os do Partido Republicano de que o projeto de lei sobre exportação de chips tornaria inevitável um ataque a Taiwan. O político liga restrições comerciais ao risco geopolítico em torno da ilha. O tema pesa para a indústria global de semicondutores, que depende de Taiwan em parte da produção de chips mais avançados, e para quem decide compras de hardware.",
+    "reasonEn": "Donald Trump warned fellow Republicans that the chip export bill would make an attack on Taiwan inevitable. The politician links trade restrictions to the geopolitical risk around the island. It matters for the global semiconductor industry, which relies on Taiwan for part of advanced chip production, and for anyone making hardware purchasing decisions.",
+    "score": 0.58,
+    "tags": [
+      "chips",
+      "geopolitica",
+      "taiwan"
+    ],
+    "img": "img/30bce7bad3c2.jpg",
+    "ts": 1798409700,
+    "addedTs": 1798448602,
+    "urlHash": "30bce7bad3c2",
+    "titleHash": "1098c8939cc0"
+  },
+  {
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "titlePt": "Google cria barreiras para o Gemini não enfraquecer a criptografia",
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "source": "TechCrunch",
+    "sources": [
+      "TechCrunch"
+    ],
+    "reason": "O Google informou que vai adicionar barreiras de proteção ao Gemini para impedir que o modelo seja usado para enfraquecer sistemas criptográficos. A meta é evitar que assistentes de IA ajudem a reverter ou degradar proteções já existentes. O anúncio interessa a engenheiros de segurança e a empresas que colocam modelos em ambientes corporativos, porque muda o que se pode delegar a um agente.",
+    "reasonEn": "Google said it will add guardrails to Gemini to stop the model from being used to weaken cryptographic systems. The goal is to prevent AI assistants from helping reverse or degrade existing protections. This matters to security engineers and to companies deploying models in corporate environments, because it changes what can be delegated to an agent.",
+    "score": 0.75,
+    "tags": [
+      "seguranca",
+      "gemini",
+      "modelos"
+    ],
+    "img": "img/5677e413727c.jpg",
+    "ts": 1798399942,
+    "addedTs": 1798448602,
+    "urlHash": "5677e413727c",
+    "titleHash": "f1a3cece3b61"
+  },
+  {
     "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
     "titlePt": "Anthropic lança Sonnet e Opus com habilidades 3D melhoradas",
     "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
